@@ -1,0 +1,460 @@
+<!DOCTYPE HTML>
+<!--
+	Hyperspace by HTML5 UP
+	html5up.net
+-->
+<html>
+<head>
+	<title>Dileep Kumar P — Portfolio</title>
+
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<noscript>
+		<link rel="stylesheet" href="assets/css/noscript.css" />
+	</noscript>
+
+<style>
+
+/* ===========================
+   CUSTOM MODERN EFFECTS
+=========================== */
+
+.main-title{
+	font-size:4rem;
+	font-weight:700;
+	letter-spacing:2px;
+	animation:slideUp 1s ease;
+}
+
+.intro-text{
+	font-size:1.2rem;
+	line-height:2;
+	opacity:0.9;
+	animation:fadeIn 2s ease;
+}
+
+.glow-btn{
+	border-radius:50px;
+	padding:0.9em 2.2em;
+	transition:0.4s;
+	box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+.glow-btn:hover{
+	transform:translateY(-5px) scale(1.05);
+	box-shadow:0 0 25px rgba(255,255,255,0.5);
+}
+
+.features section{
+	transition:0.4s ease;
+	border-radius:15px;
+}
+
+.features section:hover{
+	transform:translateY(-10px);
+	background:rgba(255,255,255,0.05);
+	box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.spotlights section{
+	transition:0.5s ease;
+}
+
+.spotlights section:hover{
+	transform:scale(1.02);
+}
+
+.project-card{
+	border-radius:20px;
+	padding:20px;
+	transition:0.4s ease;
+	background:rgba(255,255,255,0.02);
+	backdrop-filter:blur(6px);
+}
+
+.project-card:hover{
+	transform:translateY(-12px);
+	box-shadow:0 15px 35px rgba(0,0,0,0.35);
+	background:rgba(255,255,255,0.06);
+}
+
+.icons a{
+	transition:0.3s ease;
+}
+
+.icons a:hover{
+	transform:translateY(-5px) scale(1.2);
+	color:#ffffff !important;
+}
+
+.creator-line{
+	text-align:center;
+	font-size:0.9rem;
+	opacity:0.7;
+	margin-top:10px;
+}
+
+@keyframes slideUp{
+	from{
+		transform:translateY(40px);
+		opacity:0;
+	}
+	to{
+		transform:translateY(0);
+		opacity:1;
+	}
+}
+
+@keyframes fadeIn{
+	from{
+		opacity:0;
+	}
+	to{
+		opacity:1;
+	}
+}
+
+</style>
+
+</head>
+
+<body class="is-preload">
+
+	<!-- Sidebar -->
+	<section id="sidebar">
+		<div class="inner">
+			<nav>
+				<ul>
+					<li><a href="#intro">Welcome</a></li>
+					<li><a href="#one">Projects</a></li>
+					<li><a href="#two">Skills</a></li>
+					<li><a href="#three">Get in Touch</a></li>
+				</ul>
+			</nav>
+		</div>
+	</section>
+
+	<!-- Wrapper -->
+	<div id="wrapper">
+
+		<!-- Intro -->
+		<section id="intro" class="wrapper style1 fullscreen fade-up">
+			<div class="inner">
+
+				<h1 class="main-title">
+					Dileep Kumar P
+				</h1>
+
+				<p class="intro-text">
+					ECE Student at IIIT Sri City (Batch of 2028)<br />
+					Passionate about IoT Systems, Embedded Development & Secure Communication.<br />
+					Building impactful projects using C, C++, Python & Embedded Systems.
+				</p>
+
+				<ul class="actions">
+					<li>
+						<a href="#one" class="button primary large scrolly glow-btn">
+							View My Projects
+						</a>
+					</li>
+				</ul>
+
+			</div>
+		</section>
+
+		<!-- Projects -->
+		<section id="one" class="wrapper style2 spotlights">
+
+			<section>
+				<div class="content project-card" style="width:100%;">
+					<div class="inner">
+
+						<h2>Secure Communication in IoT</h2>
+
+						<p>
+							Designed a secure IoT communication system for protected data transmission.
+							Implemented authentication and encryption mechanisms for secure access control.
+							Integrated cloud communication using MQTT and HTTP protocols.
+						</p>
+
+						<p>
+							<strong>Stack:</strong>
+							Python · MQTT · HTTP · Flask · IoT Security
+						</p>
+
+						<ul class="actions">
+							<li>
+								<a href="https://github.com/Dileep27zz"
+								   target="_blank"
+								   class="button">
+								   View on GitHub
+								</a>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="content project-card" style="width:100%;">
+					<div class="inner">
+
+						<h2>Smart Door Lock System</h2>
+
+						<p>
+							Developed an IoT-based smart door lock system with dual-mode access.
+							Implemented remote unlocking and real-time security alerts.
+							Enabled secure authentication using password-based access control.
+						</p>
+
+						<p>
+							<strong>Stack:</strong>
+							Arduino Uno · ESP8266 · Blynk · IoT
+						</p>
+
+						<ul class="actions">
+							<li>
+								<a href="https://github.com/Dileep27zz"
+								   target="_blank"
+								   class="button">
+								   View on GitHub
+								</a>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+			</section>
+
+			<section>
+				<div class="content project-card" style="width:100%;">
+					<div class="inner">
+
+						<h2>Inverted Pendulum — LQR Control</h2>
+
+						<p>
+							Modeled and simulated an inverted pendulum control system.
+							Implemented hybrid control using Energy Swing-Up and LQR stabilization.
+							Improved system stability using Partial Feedback Linearization techniques.
+						</p>
+
+						<p>
+							<strong>Stack:</strong>
+							MATLAB · Simulink · LQR · Control Systems
+						</p>
+
+						<ul class="actions">
+							<li>
+								<a href="https://github.com/Dileep27zz"
+								   target="_blank"
+								   class="button">
+								   View on GitHub
+								</a>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+			</section>
+
+		</section>
+
+		<!-- Skills -->
+		<section id="two" class="wrapper style3 fade-up">
+
+			<div class="inner">
+
+				<h2>Technical Skills</h2>
+
+				<p>
+					ECE student with hands-on experience in secure IoT systems,
+					embedded applications, and software development.
+				</p>
+
+				<div class="features">
+
+					<section>
+						<span class="icon solid major fa-code"></span>
+						<h3>Programming</h3>
+						<p>C · C++ · Python</p>
+					</section>
+
+					<section>
+						<span class="icon solid major fa-lock"></span>
+						<h3>Cybersecurity</h3>
+						<p>Encryption · Authentication · Secure Communication</p>
+					</section>
+
+					<section>
+						<span class="icon solid major fa-cog"></span>
+						<h3>Embedded & IoT</h3>
+						<p>Arduino · ESP8266 · MQTT · Blynk</p>
+					</section>
+
+					<section>
+						<span class="icon solid major fa-desktop"></span>
+						<h3>Simulation & Control</h3>
+						<p>MATLAB · Simulink · LQR</p>
+					</section>
+
+					<section>
+						<span class="icon solid major fa-link"></span>
+						<h3>Backend & APIs</h3>
+						<p>Flask · HTTP · API Development</p>
+					</section>
+
+					<section>
+						<span class="icon major fa-gem"></span>
+						<h3>CS Fundamentals</h3>
+						<p>DSA · Git · GitHub · Problem Solving</p>
+					</section>
+
+				</div>
+
+			</div>
+
+		</section>
+
+		<!-- Contact -->
+		<section id="three" class="wrapper style1 fade-up">
+
+			<div class="inner">
+
+				<h2>Get in Touch</h2>
+
+				<p>
+					I’m open to internships, collaborations,
+					and exciting tech projects.
+				</p>
+
+				<div class="split style1">
+
+					<section>
+
+						<form method="post" action="#">
+
+							<div class="fields">
+
+								<div class="field half">
+									<label for="name">Name</label>
+									<input type="text" name="name" id="name" />
+								</div>
+
+								<div class="field half">
+									<label for="email">Email</label>
+									<input type="text" name="email" id="email" />
+								</div>
+
+								<div class="field">
+									<label for="message">Message</label>
+									<textarea name="message" id="message" rows="5"></textarea>
+								</div>
+
+							</div>
+
+							<ul class="actions">
+								<li>
+									<a href="" class="button submit">
+										Send Message
+									</a>
+								</li>
+							</ul>
+
+						</form>
+
+					</section>
+
+					<section>
+
+						<ul class="contact">
+
+							<li>
+								<h3>Location</h3>
+
+								<span>
+									IIIT Sri City<br />
+									Andhra Pradesh, India
+								</span>
+							</li>
+
+							<li>
+								<h3>Email</h3>
+
+								<a href="mailto:pottangidileepkumar@gmail.com">
+									pottangidileepkumar@gmail.com
+								</a>
+							</li>
+
+							<li>
+								<h3>Profiles</h3>
+
+								<ul class="icons">
+
+									<li>
+										<a href="https://github.com/Dileep27zz"
+										   target="_blank"
+										   class="icon brands fa-github">
+
+											<span class="label">GitHub</span>
+
+										</a>
+									</li>
+
+									<li>
+										<a href="https://www.linkedin.com/in/dileep-kumar-p-7811b7341"
+										   target="_blank"
+										   class="icon brands fa-linkedin-in">
+
+											<span class="label">LinkedIn</span>
+
+										</a>
+									</li>
+
+								</ul>
+
+							</li>
+
+						</ul>
+
+					</section>
+
+				</div>
+
+			</div>
+
+		</section>
+
+	</div>
+
+	<!-- Footer -->
+	<footer id="footer" class="wrapper style1-alt">
+
+		<div class="inner">
+
+			<ul class="menu">
+				<li>&copy; Dileep Kumar P. All rights reserved.</li>
+			</ul>
+
+			<p class="creator-line">
+				Created by Dileep
+			</p>
+
+		</div>
+
+	</footer>
+
+	<!-- Scripts -->
+
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+</body>
+</html>
